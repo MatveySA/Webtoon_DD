@@ -1,0 +1,25 @@
+{
+  "project": {
+    "title": "Красная нить",
+    "eyebrow": "Original webtoon · 2024",
+    "description": "История о связях, которые нельзя разорвать. Иногда одна встреча меняет всё — даже если ты к ней совсем не готов.",
+    "chapter": "Глава 01",
+    "chapterTitle": "Точка пересечения",
+    "status": "В процессе",
+    "readingTime": "12 мин чтения"
+  },
+  "team": [
+    { "name": "Алина Ветрова", "role": "Автор и сценарист", "contact": "@alina_vetrova", "link": "https://example.com" },
+    { "name": "Макс Левин", "role": "Художник", "contact": "@maxlevin.art", "link": "https://example.com" },
+    { "name": "Ника Соколова", "role": "Редактор", "contact": "@nika_words", "link": "https://example.com" }
+  ],
+  "panels": [
+    { "tone": "deep", "label": "01 / 07", "text": "Город просыпается раньше, чем люди." },
+    { "tone": "red", "label": "02 / 07", "text": "И оставляет на улицах свои следы." },
+    { "tone": "coral", "label": "03 / 07", "text": "Некоторые из них ведут прямо к тебе." },
+    { "tone": "salmon", "label": "04 / 07", "text": "Не оборачивайся." },
+    { "tone": "rose", "label": "05 / 07", "text": "Красная нить уже натянута." },
+    { "tone": "blush", "label": "06 / 07", "text": "Продолжение следует." },
+    { "tone": "white", "label": "07 / 07", "text": "Конец главы" }
+  ]
+}
