@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { ArrowDown, ArrowLeft, ArrowUpRight, ChevronDown, Clock3, Instagram, Menu, X } from 'lucide-react';
+import { ArrowDown, ArrowLeft, ArrowUpRight, ChevronDown, Clock3, Menu, X } from 'lucide-react';
 import content from '../data/site-content.json';
 import './styles.css';
 
@@ -14,7 +14,6 @@ function Header({ reading, onHome }) {
     <Logo onClick={onHome} />
     <nav className={open ? 'nav-open' : ''}>
       {reading && <button onClick={onHome}>О проекте</button>}
-      <a href="#team" onClick={() => setOpen(false)}>Команда</a>
       <a href="#about" onClick={() => setOpen(false)}>О вебтуне</a>
     </nav>
     <button className="menu-button" onClick={() => setOpen(!open)} aria-label="Меню">{open ? <X size={21}/> : <Menu size={21}/>}</button>
@@ -38,7 +37,6 @@ function Landing({ onRead }) {
         <div className="section-heading"><div><p className="eyebrow">Последний релиз</p><h2>{content.project.chapter}</h2></div><span className="status"><i/> {content.project.status}</span></div>
         <button className="chapter-card" onClick={onRead}><span className="chapter-number">01</span><span className="chapter-info"><strong>{content.project.chapterTitle}</strong><small><Clock3 size={14}/> {content.project.readingTime}</small></span><span className="card-arrow"><ArrowUpRight size={22}/></span></button>
       </section>
-      <section className="team-section" id="team"><div className="section-heading"><div><p className="eyebrow">За страницами</p><h2>Команда</h2></div><p className="team-note">Люди, которые соединяют<br/>точки в одну историю.</p></div><div className="team-grid">{content.team.map((person, i) => <article className="person" key={person.name}><div className={`avatar avatar-${i}`}>{person.name.split(' ').map(x => x[0]).join('')}</div><div><h3>{person.name}</h3><p>{person.role}</p><a href={person.link} target="_blank" rel="noreferrer"><Instagram size={14}/> {person.contact}</a></div></article>)}</div></section>
     </main>
     <footer><Logo onClick={() => window.scrollTo({top:0, behavior:'smooth'})}/><span>© 2024 DD studio</span></footer>
   </div>;

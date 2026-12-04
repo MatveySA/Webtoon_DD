@@ -8,11 +8,6 @@
     "status": "В процессе",
     "readingTime": "12 мин чтения"
   },
-  "team": [
-    { "name": "Алина Ветрова", "role": "Автор и сценарист", "contact": "@alina_vetrova", "link": "https://example.com" },
-    { "name": "Макс Левин", "role": "Художник", "contact": "@maxlevin.art", "link": "https://example.com" },
-    { "name": "Ника Соколова", "role": "Редактор", "contact": "@nika_words", "link": "https://example.com" }
-  ],
   "panels": [
     { "tone": "deep", "label": "01 / 07", "text": "Город просыпается раньше, чем люди." },
     { "tone": "red", "label": "02 / 07", "text": "И оставляет на улицах свои следы." },
